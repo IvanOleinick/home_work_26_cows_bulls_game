@@ -1,0 +1,8 @@
+Player name: ivan
+Game finished at: 2026-03-29 22:35:27
+Secret number: 5678
+Total moves: 2
+
+Game history:
+1234 (0 cows, 0 bulls)
+5678 (0 cows, 4 bulls)

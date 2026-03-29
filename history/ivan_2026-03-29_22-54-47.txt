@@ -1,0 +1,16 @@
+Player name: ivan
+Game finished at: 2026-03-29 22:54:47
+Secret number: 3489
+Total moves: 10
+
+Game history:
+1111 (0 cows, 0 bulls)
+2222 (0 cows, 0 bulls)
+3333 (0 cows, 1 bulls)
+4444 (0 cows, 1 bulls)
+5555 (0 cows, 0 bulls)
+6666 (0 cows, 0 bulls)
+7777 (0 cows, 0 bulls)
+8888 (0 cows, 1 bulls)
+9999 (0 cows, 1 bulls)
+3489 (0 cows, 4 bulls)

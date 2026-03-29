@@ -1,0 +1,34 @@
+Player name: ivan
+Game finished at: 2026-03-29 22:48:37
+Secret number: 1467
+Total moves: 28
+
+Game history:
+1234 (1 cows, 1 bulls)
+1256 (1 cows, 1 bulls)
+1278 (1 cows, 1 bulls)
+1291 (1 cows, 1 bulls)
+1234 (1 cows, 1 bulls)
+1256 (1 cows, 1 bulls)
+1278 (1 cows, 1 bulls)
+1290 (0 cows, 1 bulls)
+1243 (1 cows, 1 bulls)
+2134 (2 cows, 0 bulls)
+1324 (1 cows, 1 bulls)
+1342 (1 cows, 1 bulls)
+2341 (2 cows, 0 bulls)
+1324 (1 cows, 1 bulls)
+1342 (1 cows, 1 bulls)
+1234 (1 cows, 1 bulls)
+2134 (2 cows, 0 bulls)
+1332 (0 cows, 1 bulls)
+1234 (1 cows, 1 bulls)
+4321 (2 cows, 0 bulls)
+4213 (2 cows, 0 bulls)
+1432 (0 cows, 2 bulls)
+1456 (1 cows, 2 bulls)
+1457 (0 cows, 3 bulls)
+1287 (0 cows, 2 bulls)
+1458 (0 cows, 2 bulls)
+1456 (1 cows, 2 bulls)
+1467 (0 cows, 4 bulls)
